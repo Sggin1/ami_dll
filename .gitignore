@@ -1,0 +1,6 @@
+# Exclude proposal/draft files
+*.afl
+AFL_*.md
+post.md
+requirements.txt
+plugin_legacy.h
